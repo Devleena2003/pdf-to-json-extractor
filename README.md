@@ -76,7 +76,7 @@ pdf-to-json-extractor/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/yourusername/pdf-to-json-extractor.git
+git clone https://github.com/Devleena2003/pdf-to-json-extractor.git
 cd pdf-to-json-extractor
 ```
 
