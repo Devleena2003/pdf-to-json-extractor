@@ -1,4 +1,4 @@
-# Universal PDF to JSON Extractor
+# PDF to JSON Extractor
 
 A **robust and adaptive PDF content extraction system** that converts PDFs into structured JSON.  
 The extractor identifies **text, paragraphs, section headers, tables, and charts**, while preserving document hierarchy as much as possible.
